@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArnPlay Terraria — Игровой сервер</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">ARNPLAY<span> SERVER</span></div>
+
+        <nav>
+            <a href="#home">Главная</a>
+            <a href="#about">О сервере</a>
+            <a href="#rules">Правила</a>
+            <a href="#connect">Подключение</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="subtitle">TERRARIA MULTIPLAYER WORLD</p>
+
+                <h1>ТВОЯ ИСТОРИЯ<br>
+                    <span>НАЧИНАЕТСЯ ЗДЕСЬ</span>
+                </h1>
+
+                <p class="description">
+                    Добро пожаловать в мир ArnPlay.
+                    Исследуй, строй, сражайся и создавай
+                    собственную историю вместе с другими игроками.
+                </p>
+
+                <a href="#connect" class="main-button">
+                    ПРИСОЕДИНИТЬСЯ
+                </a>
+            </div>
+        </section>
+
+        <section class="info" id="about">
+            <h2>О НАШЕМ СЕРВЕРЕ</h2>
+            <p>
+                ArnPlay — это игровой мир Terraria,
+                в котором каждый игрок может стать частью
+                большого приключения.
+            </p>
+        </section>
+
+        <section class="rules" id="rules">
+            <h2>ПРАВИЛА СЕРВЕРА</h2>
+            <p>Уважай других игроков.</p>
+            <p>Не разрушай чужие постройки.</p>
+            <p>Не используй читы.</p>
+        </section>
+
+<section class="connect" id="connect">
+    <h2>ПОДКЛЮЧЕНИЕ К СЕРВЕРУ</h2>
+
+    <div class="server-card">
+        <p>ARNPLAY SERVER</p>
+
+        <div class="server-info">
+            <span>IP-АДРЕС</span>
+            <strong>СКОРО</strong>
+        </div>
+
+<div class="server-info">
+    <span>ПОРТ</span>
+    <strong>7777</strong>
+</div>
+
+<button class="copy-button" onclick="copyPort()">
+    СКОПИРОВАТЬ ПОРТ
+</button>
+
+<p id="copy-message"></p>
+
+        <p class="server-note">
+            Заходи в Terraria и присоединяйся к приключению!
+        </p>
+    </div>
+</section>
+    </main>
+
+    <footer>
+        ARNPLAY SERVER © 2026
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+.copy-button {
+    margin-top: 25px;
+    padding: 14px 22px;
+    width: 100%;
+    background: #c83e36;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.copy-button:hover {
+    background: #ed5147;
+}
+
+#copy-message {
+    margin-top: 12px;
+    color: #70d890;
+    font-size: 13px;
+}

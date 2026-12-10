@@ -1,0 +1,172 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101015;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    height: 75px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #09090d;
+    border-bottom: 1px solid #29232b;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.logo span {
+    color: #d34b42;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #e85b50;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background:
+        linear-gradient(90deg, #101015 5%, rgba(16,16,21,.75)),
+        url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: #e45a50;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(36px, 6vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+h1 span {
+    color: #e45a50;
+}
+
+.description {
+    color: #bbb;
+    line-height: 1.8;
+    max-width: 500px;
+    margin-bottom: 35px;
+}
+
+.main-button {
+    display: inline-block;
+    background: #c83e36;
+    color: white;
+    padding: 16px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.main-button:hover {
+    background: #ed5147;
+    transform: translateY(-3px);
+}
+
+.info, .rules, .connect {
+    padding: 75px 10%;
+    text-align: center;
+    border-bottom: 1px solid #29232b;
+}
+
+h2 {
+    color: #e45a50;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.info p, .rules p, .connect p {
+    color: #bbb;
+    line-height: 2;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    color: #777;
+    background: #09090d;
+}
+
+.server-card {
+    max-width: 500px;
+    margin: 35px auto 0;
+    padding: 30px;
+    background: #19191f;
+    border: 1px solid #63302e;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(200, 62, 54, 0.12);
+}
+
+.server-card > p:first-child {
+    color: #e45a50;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.server-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+    border-bottom: 1px solid #393039;
+}
+
+.server-info span {
+    color: #999;
+    font-size: 13px;
+}
+
+.server-info strong {
+    color: white;
+    letter-spacing: 2px;
+}
+
+.server-note {
+    margin-top: 25px;
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.6;
+}
